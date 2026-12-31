@@ -1,0 +1,8 @@
+# Preserve the original schema line endings.
+ISO-18626.xsd -text
+
+# Normalize documentation and open-code files.
+*.md text eol=lf
+docs/openCodes/*.xml text eol=lf
+docs/openCodes/*.xsd text eol=lf
+docs/openCodes/*.py text eol=lf
